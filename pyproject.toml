@@ -1,0 +1,36 @@
+[project]
+name = "road-collision-severity"
+version = "1.0.0"
+description = "Predicting fatal or serious road collisions in Great Britain from STATS19 data (MLDA CW1, student 00018555)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.0",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "scikit-learn>=1.8",
+    "imbalanced-learn>=0.14",
+    "xgboost>=3.0",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "pyarrow>=18.0",
+    "joblib>=1.4",
+    "streamlit>=1.50",
+    "plotly>=6.0",
+    "openpyxl>=3.1",
+]
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1",
+    "ipykernel>=6.29",
+    "nbconvert>=7.16",
+    "pytest>=8.3",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
