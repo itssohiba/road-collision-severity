@@ -4,7 +4,7 @@ Machine-learning model that estimates whether a reported road collision in Great
 (killed or seriously injured, *KSI*) rather than **slight**, from road, environmental and vehicle information.
 Intended use: **triage at the time a collision is reported**.
 
-**Live app:** _add your Streamlit Community Cloud link here_
+**Live app:** https://road-collision-severit-3nfvudxrx8tn33vwzbzbzb.streamlit.app/
 
 ![Dashboard](reports/figures/b6_3_hour_day_heatmap.png)
 
